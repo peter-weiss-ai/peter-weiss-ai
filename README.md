@@ -1,4 +1,4 @@
-AI product manager and data scientist. I build AI agents and LLM features, and design the evaluations that decide
+Data scientist and AI product manager. I build AI agents and LLM features, and design the evaluations that decide
 when they ship. These are 10 of the 15+ personal projects I've built with Claude Code. Every repo has tests that run
 on GitHub Actions and a Limits section that says what it can't do.
 
@@ -6,7 +6,8 @@ on GitHub Actions and a Limits section that says what it can't do.
 
 - **[mock-interviewer](https://github.com/peter-weiss-ai/mock-interviewer)**, LLM as grader: timed data science and
   AI product interviews (48 sessions, including AI-eval and LLM-judge cases) that run your SQL and Python. Claude then
-  grades each attempt against a written rubric.
+  grades each attempt against a written rubric; on 20 made-up attempts its scores matched ones set in advance 83% of
+  the time, never more than 1 point off.
 - **[agent-injection-scanner](https://github.com/peter-weiss-ai/agent-injection-scanner)**, agent security: finds
   hidden instructions aimed at a coding agent in the files it loads and the pages it reads. All 72 labelled attack
   samples match their rule and none of 75 look-alike benign texts raises an alert (a regression set, not a detection
@@ -18,7 +19,7 @@ on GitHub Actions and a Limits section that says what it can't do.
 
 | Repo | What it is | What it shows |
 |---|---|---|
-| [mock-interviewer](https://github.com/peter-weiss-ai/mock-interviewer) | Timed data science and AI product interviews; Claude grades each attempt against a rubric. | Rubric and LLM-grader design; judge-validation cases |
+| [mock-interviewer](https://github.com/peter-weiss-ai/mock-interviewer) | Timed data science and AI product interviews; Claude grades each attempt against a rubric. | Rubric and LLM-grader design; a measured grader-agreement study |
 | [agent-injection-scanner](https://github.com/peter-weiss-ai/agent-injection-scanner) | Finds prompt injection in what a coding agent reads, and risky actions after it. | Agent threat model; a labelled set of 72 attacks and 75 near-misses |
 | [job-scanner](https://github.com/peter-weiss-ai/job-scanner) | Claude Code skill: code filters job postings, Claude scores fit, the best arrive by email. | LLM as judge; untrusted input kept out of the model's instructions |
 | [scheduled-monitor-template](https://github.com/peter-weiss-ai/scheduled-monitor-template) | Scheduled "tell me when this changes" jobs, run by cron or an AI agent. | A deterministic watchdog around a job that can fail; tests that catch 31 of 31 planted bugs |
