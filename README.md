@@ -5,7 +5,8 @@ when they ship.
 
 The repos below are personal projects built with Claude Code. Each ships with synthetic or example data only.
 Every repo has a test suite that runs on GitHub Actions and a README that says what it does, how to run it, and
-what it can't do.
+what it can't do. They are 10 of the 15+ projects I've built with Claude Code. Each repo started from a single clean
+commit, so none of my personal data is in its history.
 
 ### AI agents and evaluation
 
