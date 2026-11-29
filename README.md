@@ -1,25 +1,14 @@
-Data scientist and AI product manager. I build AI agents and LLM features, and design the evaluations that decide
-when they ship. These are 10 of the 15+ personal projects I've built with Claude Code. Every repo has tests that run
-on GitHub Actions and a Limits section that says what it can't do.
-
-### Start here
-
-- **[mock-interviewer](https://github.com/peter-weiss-ai/mock-interviewer)**, LLM as grader: timed data science and
-  AI product interviews (48 sessions, including AI-eval and LLM-judge cases) that run your SQL and Python. Claude then
-  grades each attempt against a written rubric; in a two-round study on 20 made-up attempts, its scores matched ones
-  set in advance 77% to 83% of the time and were within 1 point in 148 of 150 gradings.
-- **[agent-injection-scanner](https://github.com/peter-weiss-ai/agent-injection-scanner)**, agent security: finds
-  hidden instructions aimed at a coding agent in the files it loads and the pages it reads. All 72 labelled attack
-  samples match their rule and none of 75 look-alike benign texts raises an alert (a regression set, not a detection
-  rate). No model in the loop, by design.
-- **[job-scanner](https://github.com/peter-weiss-ai/job-scanner)**, LLM as judge: code filters and remembers, Claude
-  scores fit from 1 to 5 against a written rubric, and the one outward action, an email, is guarded in code.
+<!-- About: swap this paragraph for the LinkedIn About text once it's written. -->
+I like turning a fuzzy problem into a small tool I can trust: a clear job, design decisions I can explain, tests that
+run on every push, and an honest list of what it can't do. These are 10 of the 15+ projects I've built that way, with
+Claude Code as my engineering partner: I own the product, the design and the evaluation, and Claude writes most of the
+code.
 
 ### AI agents and LLM evaluation
 
 | Repo | What it is | What it shows |
 |---|---|---|
-| [mock-interviewer](https://github.com/peter-weiss-ai/mock-interviewer) | Timed data science and AI product interviews; Claude grades each attempt against a rubric. | Rubric and LLM-grader design; a measured grader-agreement study |
+| [mock-interviewer](https://github.com/peter-weiss-ai/mock-interviewer) | Timed data science and AI product interviews; Claude grades each attempt against a rubric. | Rubric and LLM-grader design; a two-round grader-agreement study (77% to 83% exact agreement) |
 | [agent-injection-scanner](https://github.com/peter-weiss-ai/agent-injection-scanner) | Finds prompt injection in what a coding agent reads, and risky actions after it. | Agent threat model; a labelled set of 72 attacks and 75 near-misses |
 | [job-scanner](https://github.com/peter-weiss-ai/job-scanner) | Claude Code skill: code filters job postings, Claude scores fit, the best arrive by email. | LLM as judge; untrusted input kept out of the model's instructions |
 | [scheduled-monitor-template](https://github.com/peter-weiss-ai/scheduled-monitor-template) | Scheduled "tell me when this changes" jobs, run by cron or an AI agent. | A deterministic watchdog around a job that can fail; tests that catch 31 of 31 planted bugs |
