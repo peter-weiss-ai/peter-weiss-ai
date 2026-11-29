@@ -6,8 +6,8 @@ on GitHub Actions and a Limits section that says what it can't do.
 
 - **[mock-interviewer](https://github.com/peter-weiss-ai/mock-interviewer)**, LLM as grader: timed data science and
   AI product interviews (48 sessions, including AI-eval and LLM-judge cases) that run your SQL and Python. Claude then
-  grades each attempt against a written rubric; on 20 made-up attempts its scores matched ones set in advance 83% of
-  the time, never more than 1 point off.
+  grades each attempt against a written rubric; in a two-round study on 20 made-up attempts, its scores matched ones
+  set in advance 77% to 83% of the time and were within 1 point in 148 of 150 gradings.
 - **[agent-injection-scanner](https://github.com/peter-weiss-ai/agent-injection-scanner)**, agent security: finds
   hidden instructions aimed at a coding agent in the files it loads and the pages it reads. All 72 labelled attack
   samples match their rule and none of 75 look-alike benign texts raises an alert (a regression set, not a detection
