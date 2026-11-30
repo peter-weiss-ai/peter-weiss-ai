@@ -24,10 +24,10 @@ enough. These are 10 of the 15+ projects I've built this way.
 
 | Project | What it is | What it shows | Demo |
 |---|---|---|---|
-| [gravel-route-planner](https://github.com/peter-weiss-ai/gravel-route-planner) | Fits a ride-time model to past rides and checks a planned bike route. | A ride-time model fitted to past rides, with error bars and an honest error estimate | [See the map](https://github.com/peter-weiss-ai/gravel-route-planner/blob/main/docs/DEMO.md) |
-| [rehearsal-splitter](https://github.com/peter-weiss-ai/rehearsal-splitter) | Proposes song cuts in a long recording; a person confirms before export. | Saying "Unknown" instead of guessing; found all 5 songs within half a second in a test | [See a recording split](https://github.com/peter-weiss-ai/rehearsal-splitter/blob/main/docs/DEMO.md) |
+| [gravel-route-planner](https://github.com/peter-weiss-ai/gravel-route-planner) | Fits a ride-time model to past rides and checks a planned bike route. | A ride-time model with error bars, scored on rides left out of the fit | [See the map](https://github.com/peter-weiss-ai/gravel-route-planner/blob/main/docs/DEMO.md) |
+| [rehearsal-splitter](https://github.com/peter-weiss-ai/rehearsal-splitter) | Proposes song cuts in a long recording; a person confirms before export. | Saying "Unknown" instead of guessing; found all 5 songs within half a second in a synthetic test | [See a recording split](https://github.com/peter-weiss-ai/rehearsal-splitter/blob/main/docs/DEMO.md) |
 | [fantasy-lineup-monitor](https://github.com/peter-weiss-ai/fantasy-lineup-monitor) | Lineup advisor for Sleeper fantasy football that orders a move only when a fact forces one. | Rules for when to act on uncertain information; an optimizer that matches an exhaustive search on 1,000 rosters | [See a lineup report](https://github.com/peter-weiss-ai/fantasy-lineup-monitor/blob/main/docs/DEMO.md) |
-| [drum-notation-player](https://github.com/peter-weiss-ai/drum-notation-player) | A web page that turns text drum notation into sheet music and plays it. | Turning text into sheet music and playing it in time, in the browser | [Try it live](https://peter-weiss-ai.github.io/drum-notation-player/) |
+| [drum-notation-player](https://github.com/peter-weiss-ai/drum-notation-player) | A web page that turns text drum notation into sheet music and plays it. | Playback that stays in time even when the browser lags, tested with a simulated late timer | [Try it live](https://peter-weiss-ai.github.io/drum-notation-player/) |
 
 ### Writing
 
