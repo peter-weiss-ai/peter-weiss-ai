@@ -1,4 +1,4 @@
-**AI product development · LLM evaluation · agent reliability · applied data science**
+**AI Product Development · LLM Evaluation · Agent Reliability · Applied Data Science**
 
 I like building things that are actually useful, and I don't trust them until I've tested them. Every project here
 has tests that run on each push and a section on what it can't do, and where the AI's judgment is the product (the
