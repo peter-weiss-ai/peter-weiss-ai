@@ -35,7 +35,7 @@ build, how it should work, and whether it's good enough. These are 10 of the 15+
 A Financial AI series on LinkedIn about measuring LLM accuracy:
 
 - [The importance of accurate numerical handling in LLM responses](https://www.linkedin.com/pulse/importance-accurate-numerical-handling-llm-responses-peter-weiss-nre5c/)
-- [Case study: LLM response evaluation metrics](https://www.linkedin.com/pulse/case-study-llm-response-evaluation-metrics-peter-weiss-g62nc/)
+- [Case study: LLM response evaluation and metrics](https://www.linkedin.com/pulse/case-study-llm-response-evaluation-metrics-peter-weiss-g62nc/)
 
 <sub>These repos were published as fresh histories, so commit counts are low.</sub>
 
