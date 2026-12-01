@@ -1,3 +1,5 @@
+**AI product development · LLM evaluation · agent reliability · applied data science**
+
 I like building things that are actually useful, and I don't trust them until I've tested them. Every project here
 has tests that run on each push and a section on what it can't do, and where the AI's judgment is the product (the
 interview grader), a measurement of how often it gets it right. Claude Code writes most of the code; I decide what to
@@ -11,13 +13,13 @@ build, how it should work, and whether it's good enough. These are 10 of the 15+
 | [job-scanner](https://github.com/peter-weiss-ai/job-scanner) | Claude Code skill: code filters job postings, Claude scores fit, the best arrive by email. | Using AI to judge job fit, without letting the posting text steer it | [See the sheet](https://github.com/peter-weiss-ai/job-scanner/blob/main/docs/DEMO.md) |
 | [receipt-logger](https://github.com/peter-weiss-ai/receipt-logger) | Claude Code skill and CLI: reads a medical receipt, confirms the fields with you, files it in Drive and a Sheet. | An AI helper that asks before it files anything, and by default can reach only the files it created | [See a receipt filed](https://github.com/peter-weiss-ai/receipt-logger/blob/main/docs/DEMO.md) |
 
-### Agent safety and reliability
+### Agent reliability and safety
 
 | Project | What it is | What it shows | Demo |
 |---|---|---|---|
-| [agent-injection-scanner](https://github.com/peter-weiss-ai/agent-injection-scanner) | Finds prompt injection in what a coding agent reads, and risky actions after it. | How hidden instructions reach an AI agent; rules checked against 72 sample attacks and 75 harmless look-alikes written alongside them | [See a scan](https://github.com/peter-weiss-ai/agent-injection-scanner/blob/main/docs/DEMO.md) |
 | [scheduled-monitor-template](https://github.com/peter-weiss-ai/scheduled-monitor-template) | Scheduled "tell me when this changes" jobs, run by cron or an AI agent. | A scheduled job that reports its own failures; tests that catch all 31 bugs planted in the code | [See a dry run](https://github.com/peter-weiss-ai/scheduled-monitor-template#quick-start) |
 | [apple-notes-format-guard](https://github.com/peter-weiss-ai/apple-notes-format-guard) | Checks what a script's or agent's Apple Notes edit destroyed, then verifies the repair. | Checking an edit against what was actually saved, not what the script says it did | [See a repair checked](https://github.com/peter-weiss-ai/apple-notes-format-guard#quick-start) |
+| [agent-injection-scanner](https://github.com/peter-weiss-ai/agent-injection-scanner) | Finds prompt injection in what a coding agent reads, and risky actions after it. | How hidden instructions reach an AI agent; rules checked against 72 sample attacks and 75 harmless look-alikes written alongside them | [See a scan](https://github.com/peter-weiss-ai/agent-injection-scanner/blob/main/docs/DEMO.md) |
 
 ### Statistics, audio and decision rules
 
