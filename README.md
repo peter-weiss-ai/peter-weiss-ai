@@ -17,8 +17,8 @@ build, how it should work, and whether it's good enough. These are 10 of the 15+
 
 | Project | What it is | What it shows | Demo |
 |---|---|---|---|
-| [scheduled-monitor-template](https://github.com/peter-weiss-ai/scheduled-monitor-template) | Scheduled "tell me when this changes" jobs, run by cron or an AI agent. | A scheduled job that reports its own failures; tests that catch all 31 bugs planted in the code | [See a dry run](https://github.com/peter-weiss-ai/scheduled-monitor-template#quick-start) |
-| [apple-notes-format-guard](https://github.com/peter-weiss-ai/apple-notes-format-guard) | Checks what a script's or agent's Apple Notes edit destroyed, then verifies the repair. | Checking an edit against what was actually saved, not what the script says it did | [See a repair checked](https://github.com/peter-weiss-ai/apple-notes-format-guard#quick-start) |
+| [scheduled-monitor-template](https://github.com/peter-weiss-ai/scheduled-monitor-template) | Scheduled "tell me when this changes" jobs, run by cron or an AI agent. | A scheduled job that reports its own failures; tests that catch all 31 bugs planted in the code |  |
+| [apple-notes-format-guard](https://github.com/peter-weiss-ai/apple-notes-format-guard) | Checks what a script's or agent's Apple Notes edit destroyed, then verifies the repair. | Checking an edit against what was actually saved, not what the script says it did |  |
 | [agent-injection-scanner](https://github.com/peter-weiss-ai/agent-injection-scanner) | Finds prompt injection in what a coding agent reads, and risky actions after it. | How hidden instructions reach an AI agent; rules checked against 72 sample attacks and 75 harmless look-alikes written alongside them | [See a scan](https://github.com/peter-weiss-ai/agent-injection-scanner/blob/main/docs/DEMO.md) |
 
 ### Statistics, audio and decision rules
