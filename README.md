@@ -37,7 +37,7 @@ A Financial AI series on LinkedIn about measuring LLM accuracy:
 - [The importance of accurate numerical handling in LLM responses](https://www.linkedin.com/pulse/importance-accurate-numerical-handling-llm-responses-peter-weiss-nre5c/)
 - [Case study: LLM response evaluation metrics](https://www.linkedin.com/pulse/case-study-llm-response-evaluation-metrics-peter-weiss-g62nc/)
 
-<sub>All repos use synthetic or example data and were published as fresh histories, so commit counts are low.</sub>
+<sub>These repos were published as fresh histories, so commit counts are low.</sub>
 
 ### Contact
 
