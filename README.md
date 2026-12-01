@@ -1,8 +1,8 @@
 **AI Product Development · LLM Evaluation · Agent Reliability · Applied Data Science**
 
-I like building things that are actually useful, and I don't trust them until I've tested them. Every project here
-has tests that run on each push and a section on what it can't do, and where the AI's judgment is the product (the
-interview grader), a measurement of how often it gets it right. Claude Code writes most of the code; I decide what to
+I like building things that are actually useful, and I don't trust them until I've tested them. Every project here has
+tests that run on each push and a section on what it can't do. For the interview grader, where the AI's judgment is
+the product, I also measured how often it gets the score right. Claude Code writes most of the code; I decide what to
 build, how it should work, and whether it's good enough. These are 10 of the 15+ projects I've built this way.
 
 ### LLM products and evaluation
