@@ -1,8 +1,11 @@
 **AI Product Development · LLM Evaluation · Agent Reliability · Applied Data Science**
 
-I like building things that are actually useful, and I don't trust anything I build until I've tested it. Every
-project here runs its tests on each push and says what it can't do. Claude Code writes most of the code. I decide what
-to build, how it should work, and when it's good enough. These are 10 of the 15+ projects I've built this way.
+Every tool here started as an everyday problem I got tired of handling by hand. I like automating the tedious parts
+and cutting out friction.
+
+I don't trust anything I build until I've tested it, so each project runs its tests on every push and says what it
+can't do. Claude Code writes most of the code. I decide what to build, how it should work, and when it's good enough.
+These are 10 of the 15+ projects I've built this way.
 
 <table>
 <tr>
