@@ -17,8 +17,8 @@ These are 10 of the 15+ projects I've built this way.
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/peter-weiss-ai/fantasy-lineup-monitor"><img src="images/fantasy-lineup-monitor.png" width="100%" alt="A fantasy football lineup card: four swaps forced by a bye, an Out tag, an empty slot and a claim, with advice kept separate"></a><br>
 <a href="https://github.com/peter-weiss-ai/fantasy-lineup-monitor"><b>fantasy-lineup-monitor</b></a>: monitors a fantasy football lineup and suggests changes</td>
-<td width="50%" valign="top"><a href="https://github.com/peter-weiss-ai/gravel-route-planner"><img src="images/gravel-route-planner.png" width="100%" alt="A planned gravel loop open on a map, with its distance, ride time and climbing"></a><br>
-<a href="https://github.com/peter-weiss-ai/gravel-route-planner"><b>gravel-route-planner</b></a>: checks a planned ride's climbing, ride time and any changes the router made</td>
+<td width="50%" valign="top"><a href="https://github.com/peter-weiss-ai/gravel-route-planner"><img src="images/gravel-route-planner.png" width="100%" alt="Five gravel loops found around one start point, drawn on a map in different colors, with each ride's distance, gravel share and climbing"></a><br>
+<a href="https://github.com/peter-weiss-ai/gravel-route-planner"><b>gravel-route-planner</b></a>: finds gravel, road and trail rides around a start point, then checks each one</td>
 </tr>
 </table>
 
@@ -42,7 +42,7 @@ These are 10 of the 15+ projects I've built this way.
 
 | Project | What it is | What it shows | Demo |
 |---|---|---|---|
-| [gravel-route-planner](https://github.com/peter-weiss-ai/gravel-route-planner) | Fits a ride-time model to past rides and checks a planned bike route. | A ride-time model with error bars, scored on rides left out of the fit | [See the map](https://github.com/peter-weiss-ai/gravel-route-planner/blob/main/docs/DEMO.md) |
+| [gravel-route-planner](https://github.com/peter-weiss-ai/gravel-route-planner) | Finds bike rides around a start point, then checks each one's climbing, surfaces and ride time. | A search that asks a router for rides in every direction and ranks them by rules you can read; a ride-time model scored on rides left out of the fit | [See a search](https://github.com/peter-weiss-ai/gravel-route-planner/blob/main/docs/DEMO.md) |
 | [rehearsal-splitter](https://github.com/peter-weiss-ai/rehearsal-splitter) | Proposes song cuts in a long recording; a person confirms before export. | Saying "Unknown" instead of guessing; found all 5 songs within half a second in a synthetic test | [See a recording split](https://github.com/peter-weiss-ai/rehearsal-splitter/blob/main/docs/DEMO.md) |
 | [fantasy-lineup-monitor](https://github.com/peter-weiss-ai/fantasy-lineup-monitor) | Lineup advisor for Sleeper fantasy football that orders a move only when a fact forces one. | Rules for when to act on uncertain information; an optimizer that matches an exhaustive search on 1,000 rosters | [See a lineup report](https://github.com/peter-weiss-ai/fantasy-lineup-monitor/blob/main/docs/DEMO.md) |
 | [drum-notation-player](https://github.com/peter-weiss-ai/drum-notation-player) | A web page that plays drum exercises written as text, drafts notation from a lesson recording, and prints practice sheets. | Playback that stays in time even when the browser lags, tested with a simulated late timer; a transcriber scored on 72 synthetic clips | [Watch it transcribe](https://github.com/peter-weiss-ai/drum-notation-player/blob/main/docs/DEMO.md) |
