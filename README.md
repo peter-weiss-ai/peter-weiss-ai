@@ -25,7 +25,7 @@ to build, how it should work, and when it's good enough. These are 10 of the 15+
 |---|---|---|---|
 | [mock-interviewer](https://github.com/peter-weiss-ai/mock-interviewer) | Timed data science and AI product interviews; Claude grades each attempt against a rubric. | An AI grader I tested against answers with known scores: same score 77% to 83% of the time | [Watch it grade](https://github.com/peter-weiss-ai/mock-interviewer/blob/main/docs/DEMO.md) |
 | [job-scanner](https://github.com/peter-weiss-ai/job-scanner) | Claude Code skill: code filters job postings, Claude scores fit, the best arrive by email. | Using AI to judge job fit, without letting the posting text steer it | [See the sheet](https://github.com/peter-weiss-ai/job-scanner/blob/main/docs/DEMO.md) |
-| [receipt-logger](https://github.com/peter-weiss-ai/receipt-logger) | Claude Code skill and CLI for HSA receipts: reads a medical receipt, confirms the fields with you, files it in Drive and logs it in a Sheet. | An AI helper that asks before it files anything, and by default can reach only the files it created | [See a receipt filed](https://github.com/peter-weiss-ai/receipt-logger/blob/main/docs/DEMO.md) |
+| [receipt-logger](https://github.com/peter-weiss-ai/receipt-logger) | Claude Code skill and CLI that files medical receipts for an HSA: reads the receipt, confirms the fields with you, files it in Drive and logs it in a Sheet. | An AI helper that asks before it files anything, and by default can reach only the files it created | [See a receipt filed](https://github.com/peter-weiss-ai/receipt-logger/blob/main/docs/DEMO.md) |
 
 ### Agent reliability and safety
 
