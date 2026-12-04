@@ -1,9 +1,23 @@
 **AI Product Development · LLM Evaluation · Agent Reliability · Applied Data Science**
 
-I like building things that are actually useful, and I don't trust them until I've tested them. Every project here has
-tests that run on each push and a section on what it can't do. For the interview grader, where the AI's judgment is
-the product, I also measured how often it gets the score right. Claude Code writes most of the code; I decide what to
-build, how it should work, and whether it's good enough. These are 10 of the 15+ projects I've built this way.
+I like building things that are actually useful, and I don't trust anything I build until I've tested it. Every
+project here runs its tests on each push and says what it can't do. Claude Code writes most of the code. I decide what
+to build, how it should work, and when it's good enough. These are 10 of the 15+ projects I've built this way.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/peter-weiss-ai/mock-interviewer"><img src="images/mock-interviewer.gif" width="100%" alt="The mock interviewer's review screen: the answer, what went wrong, and the solution run against the practice data"></a><br>
+<a href="https://github.com/peter-weiss-ai/mock-interviewer"><b>mock-interviewer</b></a>: Claude grades a timed practice interview against a written rubric</td>
+<td width="50%" valign="top"><a href="https://github.com/peter-weiss-ai/drum-notation-player"><img src="images/drum-notation-player.gif" width="100%" alt="A drum recording transcribed into notation, played back, and turned into a printable practice sheet"></a><br>
+<a href="https://github.com/peter-weiss-ai/drum-notation-player"><b>drum-notation-player</b></a>: a drum recording in, sheet music and a practice sheet out</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/peter-weiss-ai/fantasy-lineup-monitor"><img src="images/fantasy-lineup-monitor.png" width="100%" alt="A fantasy football lineup card: four swaps forced by a bye, an Out tag, an empty slot and a claim, with advice kept separate"></a><br>
+<a href="https://github.com/peter-weiss-ai/fantasy-lineup-monitor"><b>fantasy-lineup-monitor</b></a>: lineup changes only when a fact forces one</td>
+<td width="50%" valign="top"><a href="https://github.com/peter-weiss-ai/gravel-route-planner"><img src="images/gravel-route-planner.png" width="100%" alt="A planned gravel loop open on a map, with its distance, ride time and climbing"></a><br>
+<a href="https://github.com/peter-weiss-ai/gravel-route-planner"><b>gravel-route-planner</b></a>: checks a planned ride's climbing, ride time and any changes the router made</td>
+</tr>
+</table>
 
 ### LLM products and evaluation
 
@@ -11,7 +25,7 @@ build, how it should work, and whether it's good enough. These are 10 of the 15+
 |---|---|---|---|
 | [mock-interviewer](https://github.com/peter-weiss-ai/mock-interviewer) | Timed data science and AI product interviews; Claude grades each attempt against a rubric. | An AI grader I tested against answers with known scores: same score 77% to 83% of the time | [Watch it grade](https://github.com/peter-weiss-ai/mock-interviewer/blob/main/docs/DEMO.md) |
 | [job-scanner](https://github.com/peter-weiss-ai/job-scanner) | Claude Code skill: code filters job postings, Claude scores fit, the best arrive by email. | Using AI to judge job fit, without letting the posting text steer it | [See the sheet](https://github.com/peter-weiss-ai/job-scanner/blob/main/docs/DEMO.md) |
-| [receipt-logger](https://github.com/peter-weiss-ai/receipt-logger) | Claude Code skill and CLI: reads a medical receipt, confirms the fields with you, files it in Drive and a Sheet. | An AI helper that asks before it files anything, and by default can reach only the files it created | [See a receipt filed](https://github.com/peter-weiss-ai/receipt-logger/blob/main/docs/DEMO.md) |
+| [receipt-logger](https://github.com/peter-weiss-ai/receipt-logger) | Claude Code skill and CLI for HSA receipts: reads a medical receipt, confirms the fields with you, files it in Drive and logs it in a Sheet. | An AI helper that asks before it files anything, and by default can reach only the files it created | [See a receipt filed](https://github.com/peter-weiss-ai/receipt-logger/blob/main/docs/DEMO.md) |
 
 ### Agent reliability and safety
 
