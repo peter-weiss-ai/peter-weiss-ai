@@ -25,7 +25,7 @@ Claude Code writes most of the code. I decide what to build, how it should work,
 |---|---|
 | **[mock-interviewer](https://github.com/peter-weiss-ai/mock-interviewer)** | Timed data science and AI product interviews; Claude grades each attempt against a rubric.<br>**Shows:** An AI grader I tested against answers with known scores: same score 77% to 83% of the time<br>**Demo:** [Watch it grade](https://github.com/peter-weiss-ai/mock-interviewer/blob/main/docs/DEMO.md) |
 | **[job-scanner](https://github.com/peter-weiss-ai/job-scanner)** | Claude Code skill: code filters job postings, Claude scores fit, the best arrive by email.<br>**Shows:** Using AI to judge job fit, without letting the posting text steer it<br>**Demo:** [See the sheet](https://github.com/peter-weiss-ai/job-scanner/blob/main/docs/DEMO.md) |
-| **[receipt-logger](https://github.com/peter-weiss-ai/receipt-logger)** | Claude Code skill and CLI that keeps HSA paperwork in order: reads a medical receipt, confirms the fields with you, saves it to Drive and logs it in a Sheet.<br>**Shows:** An AI helper that asks before it files anything, and by default can reach only the files it created<br>**Demo:** [See a receipt filed](https://github.com/peter-weiss-ai/receipt-logger/blob/main/docs/DEMO.md) |
+| **[receipt-logger](https://github.com/peter-weiss-ai/receipt-logger)** | Claude Code skill and CLI for HSA receipts: reads a medical receipt, confirms the fields with you, saves it to Drive and logs it in a Sheet.<br>**Shows:** An AI helper that asks before it files anything, and by default can reach only the files it created<br>**Demo:** [See a receipt filed](https://github.com/peter-weiss-ai/receipt-logger/blob/main/docs/DEMO.md) |
 
 ### Agent reliability and safety
 
