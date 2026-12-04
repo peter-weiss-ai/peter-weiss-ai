@@ -1,7 +1,7 @@
 **AI Product Development · LLM Evaluation · Agent Reliability · Applied Data Science**
 
-Every tool here started as an everyday problem I got tired of handling by hand. I like automating the tedious parts
-and cutting out friction.
+Every tool here started with a real problem: a chore I was tired of doing by hand, or something I needed and couldn't
+find. I like taking the friction out of everyday work.
 
 I don't trust anything I build until I've tested it, so each project runs its tests on every push and says what it
 can't do. Claude Code writes most of the code. I decide what to build, how it should work, and when it's good enough.
