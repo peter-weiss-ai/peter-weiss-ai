@@ -16,7 +16,7 @@ These are 10 of the 15+ projects I've built this way.
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/peter-weiss-ai/fantasy-lineup-monitor"><img src="images/fantasy-lineup-monitor.png" width="100%" alt="A fantasy football lineup card: four swaps forced by a bye, an Out tag, an empty slot and a claim, with advice kept separate"></a><br>
-<a href="https://github.com/peter-weiss-ai/fantasy-lineup-monitor"><b>fantasy-lineup-monitor</b></a>: lineup changes only when a fact forces one</td>
+<a href="https://github.com/peter-weiss-ai/fantasy-lineup-monitor"><b>fantasy-lineup-monitor</b></a>: monitors a fantasy football lineup and suggests changes</td>
 <td width="50%" valign="top"><a href="https://github.com/peter-weiss-ai/gravel-route-planner"><img src="images/gravel-route-planner.png" width="100%" alt="A planned gravel loop open on a map, with its distance, ride time and climbing"></a><br>
 <a href="https://github.com/peter-weiss-ai/gravel-route-planner"><b>gravel-route-planner</b></a>: checks a planned ride's climbing, ride time and any changes the router made</td>
 </tr>
